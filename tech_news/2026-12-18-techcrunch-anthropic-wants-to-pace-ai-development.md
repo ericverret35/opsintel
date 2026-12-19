@@ -1,0 +1,19 @@
+---
+layout: post
+title: Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+date: '2026-12-18'
+category: tech-news
+source: TechCrunch
+url: https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+tags:
+- tech-news
+- techcrunch
+---
+
+## Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+
+**Source**: TechCrunch
+
+Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.
+
+**Lien**: [Lire](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
